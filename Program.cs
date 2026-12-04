@@ -100,25 +100,128 @@ using System.Reflection.Metadata;
 //Console.WriteLine("liczba jest nie parzysta");
 //}
 
-Console.Write("Wybierz kierunek: ");
-string kierunek = Console.ReadLine()!;
+using System;
+using System.Collections.Generic;
 
-switch (kierunek)
+Console.Write("Jaki program chcesz odpalić?:");
+int ZADANIE = int.Parse(Console.ReadLine()!);
+
+//ZAD5.1:
+if(ZADANIE == 1)
 {
-    case "północ":
-        Console.WriteLine("Idziesz w strone gór");
-        break;
-    case "południe":
-        Console.WriteLine("Wyruszam w strone pustyni");
-        break;
-    case "wschód":
-        Console.WriteLine("Wyruszam w stronę lasu");
-        break;
-    case "zachód":
-        Console.WriteLine("Wyruszam w strone morza");
-        break;
-    default:
-        Console.WriteLine("Nieznay Kierunek");
-        break;
-} 
+    int[] zlotoWTurach = {5, 12, 0, 8, 15};
 
+    for (int i = 0; i < zlotoWTurach.Length; i++)
+    {
+        Console.WriteLine($"Tura {i + 1}: {zlotoWTurach[i]} sztuk złota");
+    }
+
+    int suma = 0;
+    int liczbaDobrychTur = 0;
+
+    foreach (int zloto in zlotoWTurach)
+    {
+        suma += zloto;
+        if (zloto >= 10)
+        {
+            liczbaDobrychTur++; 
+        }
+    }
+
+    double srednia = (double)suma / zlotoWTurach.Length;
+
+
+    Console.WriteLine($"Suma: {suma}");
+    Console.WriteLine($"Średnio na ture: {srednia:F2}");
+    Console.WriteLine($"Tury z wynikiem co najmniej 10: {liczbaDobrychTur}");
+    Console.WriteLine("OD KOŃCA:");
+    for (int i = zlotoWTurach.Length - 1; i >= 0; i--)
+    {
+        Console.WriteLine($"Tura {i + 1}: {zlotoWTurach[i]}");
+    }
+}
+
+//ZAD5.2:
+if(ZADANIE == 2)
+{
+    //1:
+    List<string> plecak = new List<string> { "Miecz", "Mikstura", "Pochodnia" };
+    const int limit = 6;
+
+    Console.WriteLine($"=== PLECAK ({plecak.Count}/{limit}) ===");
+    for(int i = 0; i < plecak.Count; i++)
+    {
+        Console.WriteLine($"{i + 1}. {plecak[i]}");
+    }
+
+    //2:
+    Console.Write("Podaj nazwę przedmiotów do dodania:");
+    string nowy = Console.ReadLine()!;
+    plecak.Add(nowy);
+    Console.WriteLine($"Dodano: {nowy}");
+
+    //3:
+    if (plecak.Contains("Mikstura"))
+    {
+        Console.WriteLine("Masz Miksture w plecaku.");
+        //4
+        bool usunieto = plecak.Remove("Mikstura");
+        Console.WriteLine(usunieto ? "Mikstura została użyta i usunięta." : "Nie udało sie usunąc.");
+    }
+    else
+    {
+        Console.WriteLine("Nie masz Mikstury.");
+    }
+
+    //5:
+    Console.WriteLine($" === Plecak ({plecak.Count}/{limit}) ===");
+    for (int i = 0; i < plecak.Count; i++)
+    {
+        Console.WriteLine($"{i + 1}. {plecak[i]}");
+    }   
+}
+
+//ZAD5.3:
+
+if (ZADANIE == 3)
+{
+    Dictionary<String, int> ceny = new Dictionary<string, int>
+    {
+        { "Mikstura", 15 },
+        { "Pochodnia", 5 },
+        { "Miecz", 40 },
+    };
+
+    Console.WriteLine($"Liczba pozycji w cenniku: {ceny.Count}");
+
+    //1:
+    Console.WriteLine("=== CENNIK ===");
+    foreach (KeyValuePair<string, int> para in ceny)
+    {
+        Console.WriteLine($"{para.Key}: {para.Value} sztuk złota");
+    }
+
+    Console.WriteLine("Podaj nazwe przedmiotu:");
+    string nazwa = Console.ReadLine()!;
+
+    if (ceny.ContainsKey(nazwa))
+    {
+        Console.WriteLine($"Cena: {ceny[nazwa]} sztuk złota");
+    }
+    else
+    {
+        Console.WriteLine("Nie ma Takiego przedmiotu");
+    }
+    //3:
+
+    ceny["Mikstura"] = 12;
+    Console.WriteLine("Cena mikstury zmieniona na 12");
+    //4:
+
+    Console.WriteLine("=== Cennik ===");
+    foreach (KeyValuePair<string, int> para in ceny)
+    {
+        Console.WriteLine($"{para.Key}: {para.Value} sztuk złota.");
+    }
+
+}
