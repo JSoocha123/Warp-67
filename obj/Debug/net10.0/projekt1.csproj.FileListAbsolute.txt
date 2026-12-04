@@ -13,3 +13,20 @@ C:\Users\s38640\projekt1\obj\Debug\net10.0\projekt1.pdb
 C:\Users\s38640\projekt1\obj\Debug\net10.0\projekt1.genruntimeconfig.cache
 C:\Users\s38640\projekt1\obj\Debug\net10.0\ref\projekt1.dll
 C:\Users\s38640\projekt1\obj\Debug\net10.0\projekt1.sourcelink.json
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.exe
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.deps.json
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.runtimeconfig.json
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.runtimeconfig.dev.json
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.dll
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\bin\Debug\net10.0\projekt1.pdb
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.AssemblyInfoInputs.cache
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.AssemblyInfo.cs
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.csproj.CoreCompileInputs.cache
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.sourcelink.json
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.dll
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\refint\projekt1.dll
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.pdb
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.genruntimeconfig.cache
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\ref\projekt1.dll
+D:\Pulpit\studia\programowanie\LAB 8\Warp-67\obj\Debug\net10.0\projekt1.csproj.Up2Date

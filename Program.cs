@@ -1,4 +1,4 @@
-﻿//Console.Write("Hello");
+﻿﻿//Console.Write("Hello");
 //Console.WriteLine("World");
 using System.Data;
 using System.Reflection.Metadata;
@@ -121,4 +121,7 @@ switch (kierunek)
         Console.WriteLine("Nieznay Kierunek");
         break;
 } 
+
+
+
 
